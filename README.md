@@ -11,36 +11,41 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1. First, open Autodesk Fusion 360 and create a new design file. 
+2. Select the required plane and start a new sketch. 
+3. Draw the main base profile with an overall length of 52 mm and width of 40 mm.
+<img width="763" height="432" alt="image" src="https://github.com/user-attachments/assets/9cf6deb4-70d1-4f88-ae29-7b6d0eddc5da" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Create the rounded front portion using a radius of R16 mm. 
+5. Draw a circular hole at the centre of the rounded portion with a diameter of Ø16 mm.
+<img width="759" height="426" alt="image" src="https://github.com/user-attachments/assets/6bff9423-1462-4215-b201-6b34fc3ebc89" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+6. Create the fork-shaped portion by drawing two parallel arms, each having a thickness 
+of 11 mm, with a gap of 18 mm between them. 
+7. Maintain the connecting portion with a thickness of 11 mm as shown in the top view. 
+8. Use the Extrude command to give the main body the required height of 32 mm.
+<img width="763" height="429" alt="image" src="https://github.com/user-attachments/assets/a38b93ba-af15-44f1-98c6-c17a814843fa" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+9. Create a cylindrical shaft on the front face of the component using the Circle tool with 
+a diameter of Ø18 mm.
+<img width="760" height="433" alt="image" src="https://github.com/user-attachments/assets/9ba33ef0-ade4-4abd-a306-a975a5213935" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+10. Extrude the cylindrical shaft to a length of 32 mm. 
+11. Maintain the distance of 36 mm from the hole centre to the rear face of the main 
+body. 
+12. Check all the dimensions and make the necessary adjustments to match the given 
+drawing.
+<img width="756" height="426" alt="image" src="https://github.com/user-attachments/assets/a7126e27-0bcc-47b3-969f-7722981e01b3" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+13. Finally, complete the 3D model and save the design.
+<img width="762" height="435" alt="image" src="https://github.com/user-attachments/assets/88686aea-392e-4e8c-89ef-5bcd750679f5" />
+    
 
 ## OUTPUT:
+
+<img width="753" height="436" alt="image" src="https://github.com/user-attachments/assets/f96c61b3-d601-423e-9b61-14bb0a6a74bb" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
